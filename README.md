@@ -1,3 +1,11 @@
+# Blocos — página de download
+
+Página estática em português para baixar o APK do jogo **Blocos** no celular.
+
+Abra `index.html` (ou sirva a pasta do repositório) e use o botão **Baixar APK**. O arquivo `blocos-debug.apk` fica na raiz do repositório, junto com `blocos-source.zip`.
+
+O template Streamlit original (`streamlit_app.py`) permanece no repositório.
+
 # 🎈 Blank app template
 
 A simple Streamlit app template for you to modify!
